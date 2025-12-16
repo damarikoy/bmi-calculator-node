@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>BMI Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>BMI Calculator</h1>
+
+    <form action="/calculate-bmi" method="POST">
+        <label>Weight (kg):</label>
+        <input type="number" name="weight" step="0.1" required><br><br>
+
+        <label>Height (m):</label>
+        <input type="number" name="height" step="0.01" required><br><br>
+
+        <label>Fat Density:</label>
+        <input type="number" name="fatDensity" step="0.1" required><br><br>
+
+        <label>Muscle Index:</label>
+        <input type="number" name="muscleIndex" step="0.1" required><br><br>
+
+        <button type="submit">Calculate BMI</button>
+    </form>
+</body>
+</html>
